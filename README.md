@@ -2,8 +2,8 @@
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────┐
-│ profile   CS Undergrad | ML Infrastructure , Cloud-Native Orchestration,
-| Distributed systems, Backend/Fullstack, Systems Engineering, MlOps    │
+│ profile   CS Undergrad | ML Infrastructure, Cloud-Native Orchestration,
+| Distributed systems, Backend/Fullstack, Systems Engineering, MLOps    │
 │ trust     Active Contributor @kubeflow under maintainer guidance      │
 │ impact    Built core SDK compiler fixes & automated LLM triage tools  │
 │ strength  Distributed workflow engines, Pipeline IR spec serialization │
@@ -13,16 +13,12 @@
 Python • Go • Kubernetes • Docker • Argo Workflows • LangGraph • Git
 
 ### Current Tackling Issue:
-https://github.com/kubeflow/pipelines/issues/13239  area/sdk
-### And all opened PRs:
+https://github.com/kubeflow/pipelines/issues/14032  -> area/backend, kind/bug  -> This issue is an optimization for current backend work in the kubeflow/pipelines repository that proposes to enforce terminal-run immutability and versioned task snapshots.
 
-- https://github.com/kubeflow/pipelines/pull/13707  ---> this PR fixes the issue #13239 - runtime bug where dsl.ParallelFor with a custom name brreaks downstream dsl.Collected output resolution at runtime.
-to ensure output resolution works, taskInfo.name is now aligned to the internal system ID (e.g., for-loop-2), addressed the sibling issue for same loops names.
+### And all open PRs:
 
-- https://github.com/kubeflow/mcp-server/issues/99 ---> This issue addresses adding a unit test in the kubeflow/mcp-server covering chained exceptions (cause) for ApiException (404 Not Found) scenarios. This will improve our debuggability when dealing with K8s API errors in the trainer and discovery modules.
+https://github.com/kubeflow/pipelines/pull/13653  -> This PR highlights the harness around skills for the kubeflow/pipelines repository. It has benchmarks with data as how LLMs performed, and the pipelines are deployed without_skill and with_skill, following Vercel's agentskills: [agentskills.io](https://agentskills.io/skill-creation/evaluating-skills). 
 
 
 ### 📈 Open Source Footprint
-- 📌 [Selected Engineering Highlights](./highlights.md) — A deep dive into my core contributions.
-
-- 📦 [Kubeflow Pipelines Portfolio](https://github.com/kubeflow/pipelines/pulls?q=is%3Apr+author%3Amodichika) — Tracking my compiler & agentic workflow PRs.
+- 📌 [Selected Engineering Highlights](./highlights.md) — A deep dive into my core contributions. 
