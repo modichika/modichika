@@ -3,6 +3,7 @@
 ```text
 ┌────────────────────────────────────────────────────────────────────────┐
 │ profile   CS Undergrad | ML Infrastructure, Cloud-Native Orchestration,
+| you can reach me out at: shristimodi95@gmail.com
 | Distributed systems, Backend/Fullstack, Systems Engineering, MLOps    │
 │ trust     Active Contributor @kubeflow under maintainer guidance      │
 │ impact    Built core SDK compiler fixes & automated LLM triage tools  │
