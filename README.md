@@ -2,12 +2,13 @@
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────┐
-│ profile   CS Undergrad | ML Infrastructure, Cloud-Native Orchestration,
-| you can reach me out at: shristimodi95@gmail.com
-| Distributed systems, Backend/Fullstack, Systems Engineering, MLOps    │
-│ trust     Active Contributor @kubeflow under maintainer guidance      │
-│ impact    Built core SDK compiler fixes & automated LLM triage tools  │
-│ strength  Distributed workflow engines, Pipeline IR spec serialization │
+│ profile   AI/ML Infrastructure, MLOps Infrastructure, Cloud-Native     |
+| Orchestration.                                                         |
+| you can reach me out at: shristimodi95@gmail.com                       |
+| Distributed systems, Backend/Full-stack, Systems Engineering           │
+│ trust     Active Contributor @kubeflow under maintainer guidance       │
+│ impact    Built core SDK compiler fixes & automated LLM triage tools   │
+│ strength  Distributed systems, Go, Python, Agentic AI                  │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 ### Core Stack:
